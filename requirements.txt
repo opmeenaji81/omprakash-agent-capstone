@@ -1,0 +1,9 @@
+langchain>=0.3
+langgraph>=0.2
+langchain-ollama>=0.2
+langchain-mcp-adapters>=0.1
+fastmcp>=2.0
+mcp-server-sqlite   # official SQLite MCP server (run via uvx; listed for reference)
+langfuse>=3.0
+pydantic>=2
+python-dotenv

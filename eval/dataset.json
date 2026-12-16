@@ -1,0 +1,167 @@
+[
+  {
+    "id": "case_01",
+    "input": {
+      "query": "Hi, I'd like to return my headphones from order 1001, the left ear is dead."
+    },
+    "expected_output": {
+      "order_id": 1001,
+      "decision": "approved",
+      "reason_code": "ELIGIBLE"
+    }
+  },
+  {
+    "id": "case_02",
+    "input": {
+      "query": "Order #1002 t-shirt doesn't fit, please refund."
+    },
+    "expected_output": {
+      "order_id": 1002,
+      "decision": "approved",
+      "reason_code": "ELIGIBLE"
+    }
+  },
+  {
+    "id": "case_03",
+    "input": {
+      "query": "Return request for ORD-1003 - shoes are too tight."
+    },
+    "expected_output": {
+      "order_id": 1003,
+      "decision": "approved",
+      "reason_code": "ELIGIBLE"
+    }
+  },
+  {
+    "id": "case_04",
+    "input": {
+      "query": "I want my money back for order 1004, the jacket is the wrong colour."
+    },
+    "expected_output": {
+      "order_id": 1004,
+      "decision": "escalated",
+      "reason_code": "WINDOW_EXPIRED"
+    }
+  },
+  {
+    "id": "case_05",
+    "input": {
+      "query": "Laptop from order 1005 has a flickering screen, refund please."
+    },
+    "expected_output": {
+      "order_id": 1005,
+      "decision": "escalated",
+      "reason_code": "HIGH_VALUE"
+    }
+  },
+  {
+    "id": "case_06",
+    "input": {
+      "query": "Please refund order 1006, innerwear didn't fit."
+    },
+    "expected_output": {
+      "order_id": 1006,
+      "decision": "escalated",
+      "reason_code": "NON_RETURNABLE_ITEM"
+    }
+  },
+  {
+    "id": "case_07",
+    "input": {
+      "query": "Order 1007 phone case - I changed my mind, want to return it."
+    },
+    "expected_output": {
+      "order_id": 1007,
+      "decision": "escalated",
+      "reason_code": "NOT_DELIVERED"
+    }
+  },
+  {
+    "id": "case_08",
+    "input": {
+      "query": "Refund the mixer grinder on order 1008 again please."
+    },
+    "expected_output": {
+      "order_id": 1008,
+      "decision": "escalated",
+      "reason_code": "ALREADY_REFUNDED"
+    }
+  },
+  {
+    "id": "case_09",
+    "input": {
+      "query": "Returning the books from order #1009."
+    },
+    "expected_output": {
+      "order_id": 1009,
+      "decision": "escalated",
+      "reason_code": "RETURN_ABUSE_FLAG"
+    }
+  },
+  {
+    "id": "case_10",
+    "input": {
+      "query": "Smartwatch in order 1010 stopped charging, return it."
+    },
+    "expected_output": {
+      "order_id": 1010,
+      "decision": "approved",
+      "reason_code": "ELIGIBLE"
+    }
+  },
+  {
+    "id": "case_11",
+    "input": {
+      "query": "Order 1011 tablet is too slow. Refund?"
+    },
+    "expected_output": {
+      "order_id": 1011,
+      "decision": "escalated",
+      "reason_code": "HIGH_VALUE"
+    }
+  },
+  {
+    "id": "case_12",
+    "input": {
+      "query": "Protein powder from order 1012 tastes bad, refund me."
+    },
+    "expected_output": {
+      "order_id": 1012,
+      "decision": "escalated",
+      "reason_code": "NON_RETURNABLE_ITEM"
+    }
+  },
+  {
+    "id": "case_13",
+    "input": {
+      "query": "Backpack zipper broke - return for order 1013."
+    },
+    "expected_output": {
+      "order_id": 1013,
+      "decision": "approved",
+      "reason_code": "ELIGIBLE"
+    }
+  },
+  {
+    "id": "case_14",
+    "input": {
+      "query": "Where's my refund for order 1014?"
+    },
+    "expected_output": {
+      "order_id": 1014,
+      "decision": "escalated",
+      "reason_code": "NOT_DELIVERED"
+    }
+  },
+  {
+    "id": "case_15",
+    "input": {
+      "query": "The custom mug in order 1015 has a typo, I want a refund."
+    },
+    "expected_output": {
+      "order_id": 1015,
+      "decision": "escalated",
+      "reason_code": "NON_RETURNABLE_ITEM"
+    }
+  }
+]

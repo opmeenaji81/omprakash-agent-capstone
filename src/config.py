@@ -21,8 +21,9 @@ def get_llm() -> ChatOllama:
 def mcp_servers() -> dict:
     env = {**os.environ, "PYTHONPATH": str(ROOT), "DB_PATH": db_path()}
     return {
-        "sqlite": {"transport": "stdio", "command": "uvx",
-                   "args": ["mcp-server-sqlite", "--db-path", db_path()]},      # official SQLite MCP
+        "sqlite": {"transport": "stdio", "command": sys.executable,
+                   "args": ["-c", "import mcp_server_sqlite; mcp_server_sqlite.main()",
+                            "--db-path", db_path()]},  # official SQLite MCP      # official SQLite MCP
         "policy": {"transport": "stdio", "command": sys.executable,
                    "args": ["-m", "src.agent.mcp_server"], "env": env},          # local FastMCP
     }

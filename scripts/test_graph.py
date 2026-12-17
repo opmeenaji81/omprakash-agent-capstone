@@ -17,3 +17,6 @@ async def main():
         print("  reply:", out["final_message"])
 
 asyncio.run(main())
+
+from langfuse import get_client
+get_client().flush()

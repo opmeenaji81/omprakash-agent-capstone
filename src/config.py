@@ -16,7 +16,8 @@ def db_path() -> str:
 def get_llm() -> ChatOllama:
     return ChatOllama(model=os.getenv("OLLAMA_MODEL", "qwen3:4b"),
                       base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"),
-                      num_ctx=8192, temperature=0)
+                      num_ctx=8192, temperature=0,
+                      reasoning = False)
 
 def mcp_servers() -> dict:
     env = {**os.environ, "PYTHONPATH": str(ROOT), "DB_PATH": db_path()}

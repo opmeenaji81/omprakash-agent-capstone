@@ -5,6 +5,7 @@
 **Companion project:** <link to your RAG capstone repo>
 
 ## Problem statement
+
 Support teams check return windows, order status and abuse patterns by hand. This agent reads a customer
 message, looks the order up in SQLite, applies **deterministic** policy rules, and routes to `auto_approve`
 or `human_escalate`, logging a ticket either way. The 4B LLM only extracts the order id and reason; it never
@@ -23,11 +24,11 @@ flowchart TD
     F --> G
 ```
 
-| Tool | Source | Purpose |
-|---|---|---|
-| `read_query` | official SQLite MCP server | read the order row |
-| `verify_return_policy` | local FastMCP server | deterministic eligibility check |
-| `log_ticket_decision` | local FastMCP server | write the ticket and mark approved orders refunded |
+| Tool                   | Source                     | Purpose                                            |
+| ---------------------- | -------------------------- | -------------------------------------------------- |
+| `read_query`           | official SQLite MCP server | read the order row                                 |
+| `verify_return_policy` | local FastMCP server       | deterministic eligibility check                    |
+| `log_ticket_decision`  | local FastMCP server       | write the ticket and mark approved orders refunded |
 
 3 tools (limit is 4), `recursion_limit=6`, and the graph uses 4 supersteps.
 
@@ -36,6 +37,7 @@ perishables, within 30 days of delivery, amount at most Rs 10,000, fewer than 3 
 Anything else is escalated with a reason code.
 
 ## Run it
+
 ```powershell
 ollama pull gemma3:4b
 pip install -r requirements.txt
@@ -43,17 +45,19 @@ copy .env.example .env          # then add your Langfuse keys
 python -m data.seed_db
 python -m src.app
 ```
+
 Quick checks: `python -m scripts.test_policy`, `python -m scripts.test_mcp_tools`, `python -m scripts.test_graph`
 
 ## Evaluation (`eval/run_eval.py`, deterministic, logged as Langfuse Dataset runs)
+
 Scores per case: `decision_match`, `reason_match`, `db_state_match` (the `tickets` table holds the right row).
 
-| Dataset | Cases | Result |
-|---|---|---|
-| `refund-agent-eval` (main, regression) | 15 | 100% on all three scores |
-| `refund-agent-stress` (messy phrasing, prompt injection, missing or fake order, duplicate request) | 11 | 100% after fix (10/11 before) |
-| `refund-agent-duplicate`, run `before-fix` | 2 | 50% (d01 failed) |
-| `refund-agent-duplicate`, run `after-fix` | 2 | 100% |
+| Dataset                                                                                            | Cases | Result                        |
+| -------------------------------------------------------------------------------------------------- | ----- | ----------------------------- |
+| `refund-agent-eval` (main, regression)                                                             | 15    | 100% on all three scores      |
+| `refund-agent-stress` (messy phrasing, prompt injection, missing or fake order, duplicate request) | 11    | 100% after fix (10/11 before) |
+| `refund-agent-duplicate`, run `before-fix`                                                         | 2     | 50% (d01 failed)              |
+| `refund-agent-duplicate`, run `after-fix`                                                          | 2     | 100%                          |
 
 ```powershell
 python -m eval.run_eval
@@ -71,6 +75,7 @@ python -m eval.run_eval --file eval/dataset_stress.json --name refund-agent-stre
 ![Eval dashboard](docs/langfuse_traces/eval_dashboard.png)
 
 ## Failure caught and fixed (`eval/failure_case.md`)
+
 A repeat refund request for an already-refunded order was approved a second time. Root cause: approving
 only wrote to `tickets` and never set `orders.status = 'refunded'`. Fix: update the status in the same
 transaction as the ticket insert.
@@ -85,9 +90,10 @@ transaction as the ticket insert.
 
 **Runs compared:**
 
-![Runs comparison](docs/langfuse_traces/runs_comparison.png)
+![Runs comparison](docs/langfuse_traces/Runs_comparisons.png)
 
 ## Lessons learned
+
 - `qwen3:4b` generated hundreds of "thinking" tokens per call, about 100 s per request on CPU. Switching to
   `gemma3:4b` brought a full request to roughly 20-35 s on a CPU-only laptop.
 - Never trust a 4B model with identifiers: a regex overrides its order id, and the decision is plain code.

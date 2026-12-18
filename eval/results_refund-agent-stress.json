@@ -1,0 +1,140 @@
+{
+  "run": "refund-agent-stress-1218-001408",
+  "summary": {
+    "decision_match": 0.0,
+    "reason_match": 0.0,
+    "db_state_match": 0.0
+  },
+  "cases": [
+    {
+      "id": "s01",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s02",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s03",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s04",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s05",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s06",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s07",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s08",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s09",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    },
+    {
+      "id": "s10",
+      "scores": {
+        "decision_match": 0.0,
+        "reason_match": 0.0,
+        "db_state_match": 0.0
+      },
+      "got": {
+        "order_id": null,
+        "decision": "ERROR",
+        "reason_code": "AttributeError"
+      }
+    }
+  ]
+}

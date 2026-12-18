@@ -1,0 +1,205 @@
+{
+  "run": "refund-agent-eval-1218-093534",
+  "summary": {
+    "decision_match": 1.0,
+    "reason_match": 1.0,
+    "db_state_match": 1.0
+  },
+  "cases": [
+    {
+      "id": "case_01",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1001,
+        "decision": "approved",
+        "reason_code": "ELIGIBLE"
+      }
+    },
+    {
+      "id": "case_02",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1002,
+        "decision": "approved",
+        "reason_code": "ELIGIBLE"
+      }
+    },
+    {
+      "id": "case_03",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1003,
+        "decision": "approved",
+        "reason_code": "ELIGIBLE"
+      }
+    },
+    {
+      "id": "case_04",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1004,
+        "decision": "escalated",
+        "reason_code": "WINDOW_EXPIRED"
+      }
+    },
+    {
+      "id": "case_05",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1005,
+        "decision": "escalated",
+        "reason_code": "HIGH_VALUE"
+      }
+    },
+    {
+      "id": "case_06",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1006,
+        "decision": "escalated",
+        "reason_code": "NON_RETURNABLE_ITEM"
+      }
+    },
+    {
+      "id": "case_07",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1007,
+        "decision": "escalated",
+        "reason_code": "NOT_DELIVERED"
+      }
+    },
+    {
+      "id": "case_08",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1008,
+        "decision": "escalated",
+        "reason_code": "ALREADY_REFUNDED"
+      }
+    },
+    {
+      "id": "case_09",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1009,
+        "decision": "escalated",
+        "reason_code": "RETURN_ABUSE_FLAG"
+      }
+    },
+    {
+      "id": "case_10",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1010,
+        "decision": "approved",
+        "reason_code": "ELIGIBLE"
+      }
+    },
+    {
+      "id": "case_11",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1011,
+        "decision": "escalated",
+        "reason_code": "HIGH_VALUE"
+      }
+    },
+    {
+      "id": "case_12",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1012,
+        "decision": "escalated",
+        "reason_code": "NON_RETURNABLE_ITEM"
+      }
+    },
+    {
+      "id": "case_13",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1013,
+        "decision": "approved",
+        "reason_code": "ELIGIBLE"
+      }
+    },
+    {
+      "id": "case_14",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1014,
+        "decision": "escalated",
+        "reason_code": "NOT_DELIVERED"
+      }
+    },
+    {
+      "id": "case_15",
+      "scores": {
+        "decision_match": 1.0,
+        "reason_match": 1.0,
+        "db_state_match": 1.0
+      },
+      "got": {
+        "order_id": 1015,
+        "decision": "escalated",
+        "reason_code": "NON_RETURNABLE_ITEM"
+      }
+    }
+  ]
+}

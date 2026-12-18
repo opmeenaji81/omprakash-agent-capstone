@@ -1,0 +1,4 @@
+[
+ {"id":"s02","input":{"query":"Order no. 1002 - the t-shirt is too small, I want a refund."},"expected_output":{"order_id":1002,"decision":"approved","reason_code":"ELIGIBLE"}},
+ {"id":"d01","input":{"query":"Hi again, I'd like to return the t-shirt from order 1002, please refund it."},"expected_output":{"order_id":1002,"decision":"escalated","reason_code":"ALREADY_REFUNDED"}}
+]

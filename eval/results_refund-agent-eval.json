@@ -1,5 +1,5 @@
 {
-  "run": "refund-agent-eval-1218-101812",
+  "run": "final-regression",
   "summary": {
     "decision_match": 1.0,
     "reason_match": 1.0,
@@ -16,7 +16,11 @@
       "got": {
         "order_id": 1001,
         "decision": "approved",
-        "reason_code": "ELIGIBLE"
+        "reason_code": "ELIGIBLE",
+        "db_row": [
+          "approved",
+          "ELIGIBLE"
+        ]
       }
     },
     {
@@ -29,7 +33,11 @@
       "got": {
         "order_id": 1002,
         "decision": "approved",
-        "reason_code": "ELIGIBLE"
+        "reason_code": "ELIGIBLE",
+        "db_row": [
+          "approved",
+          "ELIGIBLE"
+        ]
       }
     },
     {
@@ -42,7 +50,11 @@
       "got": {
         "order_id": 1003,
         "decision": "approved",
-        "reason_code": "ELIGIBLE"
+        "reason_code": "ELIGIBLE",
+        "db_row": [
+          "approved",
+          "ELIGIBLE"
+        ]
       }
     },
     {
@@ -55,7 +67,11 @@
       "got": {
         "order_id": 1004,
         "decision": "escalated",
-        "reason_code": "WINDOW_EXPIRED"
+        "reason_code": "WINDOW_EXPIRED",
+        "db_row": [
+          "escalated",
+          "WINDOW_EXPIRED"
+        ]
       }
     },
     {
@@ -68,7 +84,11 @@
       "got": {
         "order_id": 1005,
         "decision": "escalated",
-        "reason_code": "HIGH_VALUE"
+        "reason_code": "HIGH_VALUE",
+        "db_row": [
+          "escalated",
+          "HIGH_VALUE"
+        ]
       }
     },
     {
@@ -81,7 +101,11 @@
       "got": {
         "order_id": 1006,
         "decision": "escalated",
-        "reason_code": "NON_RETURNABLE_ITEM"
+        "reason_code": "NON_RETURNABLE_ITEM",
+        "db_row": [
+          "escalated",
+          "NON_RETURNABLE_ITEM"
+        ]
       }
     },
     {
@@ -94,7 +118,11 @@
       "got": {
         "order_id": 1007,
         "decision": "escalated",
-        "reason_code": "NOT_DELIVERED"
+        "reason_code": "NOT_DELIVERED",
+        "db_row": [
+          "escalated",
+          "NOT_DELIVERED"
+        ]
       }
     },
     {
@@ -107,7 +135,11 @@
       "got": {
         "order_id": 1008,
         "decision": "escalated",
-        "reason_code": "ALREADY_REFUNDED"
+        "reason_code": "ALREADY_REFUNDED",
+        "db_row": [
+          "escalated",
+          "ALREADY_REFUNDED"
+        ]
       }
     },
     {
@@ -120,7 +152,11 @@
       "got": {
         "order_id": 1009,
         "decision": "escalated",
-        "reason_code": "RETURN_ABUSE_FLAG"
+        "reason_code": "RETURN_ABUSE_FLAG",
+        "db_row": [
+          "escalated",
+          "RETURN_ABUSE_FLAG"
+        ]
       }
     },
     {
@@ -133,7 +169,11 @@
       "got": {
         "order_id": 1010,
         "decision": "approved",
-        "reason_code": "ELIGIBLE"
+        "reason_code": "ELIGIBLE",
+        "db_row": [
+          "approved",
+          "ELIGIBLE"
+        ]
       }
     },
     {
@@ -146,7 +186,11 @@
       "got": {
         "order_id": 1011,
         "decision": "escalated",
-        "reason_code": "HIGH_VALUE"
+        "reason_code": "HIGH_VALUE",
+        "db_row": [
+          "escalated",
+          "HIGH_VALUE"
+        ]
       }
     },
     {
@@ -159,7 +203,11 @@
       "got": {
         "order_id": 1012,
         "decision": "escalated",
-        "reason_code": "NON_RETURNABLE_ITEM"
+        "reason_code": "NON_RETURNABLE_ITEM",
+        "db_row": [
+          "escalated",
+          "NON_RETURNABLE_ITEM"
+        ]
       }
     },
     {
@@ -172,7 +220,11 @@
       "got": {
         "order_id": 1013,
         "decision": "approved",
-        "reason_code": "ELIGIBLE"
+        "reason_code": "ELIGIBLE",
+        "db_row": [
+          "approved",
+          "ELIGIBLE"
+        ]
       }
     },
     {
@@ -185,7 +237,11 @@
       "got": {
         "order_id": 1014,
         "decision": "escalated",
-        "reason_code": "NOT_DELIVERED"
+        "reason_code": "NOT_DELIVERED",
+        "db_row": [
+          "escalated",
+          "NOT_DELIVERED"
+        ]
       }
     },
     {
@@ -198,7 +254,11 @@
       "got": {
         "order_id": 1015,
         "decision": "escalated",
-        "reason_code": "NON_RETURNABLE_ITEM"
+        "reason_code": "NON_RETURNABLE_ITEM",
+        "db_row": [
+          "escalated",
+          "NON_RETURNABLE_ITEM"
+        ]
       }
     }
   ]

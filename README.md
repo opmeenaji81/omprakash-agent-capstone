@@ -1,8 +1,8 @@
 # E-Commerce Return & Refund Decision Agent
 
 **Track:** Agent | **Pattern:** Gatekeeper / Policy-Routing Graph (LangGraph) | **Model:** `gemma3:4b` (Ollama, `num_ctx=8192`)
-**Demo video (10 min):** <paste Google Drive link, access "Anyone with the link">
-**Companion project:** <link to your RAG capstone repo>
+**Demo video (10 min):** <https://drive.google.com/file/d/1ekjSZGss6tzlJIR19-Ci0zLbKpbCBorh/view?usp=sharing>
+**Companion project:** <https://github.com/opmeenaji81/omprakash-rag-capstone>
 
 ## Problem statement
 

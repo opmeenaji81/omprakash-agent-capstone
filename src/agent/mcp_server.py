@@ -15,16 +15,19 @@ def verify_return_policy(status: str, category: str, amount: float, delivered_da
                                   is_final_sale, os.getenv("POLICY_AS_OF") or None)
     return {"decision": decision, "reason_code": code}
 
+
 @mcp.tool()
 def log_ticket_decision(order_id: int, decision: str, reason_code: str) -> dict:
-    """Persist the final decision ('approved' or 'escalated') to the tickets table."""
+    """Persist the final decision ('approved' or 'escalated') to the tickets table.
+    When approved, also marks the order as 'refunded' so it cannot be refunded twice."""
     if decision not in ("approved", "escalated"):
         return {"error": "decision must be 'approved' or 'escalated'"}
     con = sqlite3.connect(DB)
     cur = con.execute("INSERT INTO tickets(order_id, decision, reason_code) VALUES (?,?,?)",
                       (order_id, decision, reason_code))
+    if decision == "approved":
+        con.execute("UPDATE orders SET status = 'refunded' WHERE order_id = ?", (order_id,))
     con.commit(); tid = cur.lastrowid; con.close()
     return {"ticket_id": tid, "order_id": order_id, "decision": decision, "reason_code": reason_code}
-
 if __name__ == "__main__":
     mcp.run()  # stdio
